@@ -1,4 +1,3 @@
-# Transactions
 
  The library has classes for the transaction primitives in Bitcoin:
  
