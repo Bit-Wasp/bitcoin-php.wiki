@@ -1,5 +1,5 @@
 
-[Factory classes](Factory%20Classes.md)
+[Factory classes](Factory-Classes)
 
 [Script](Script.md)
 
