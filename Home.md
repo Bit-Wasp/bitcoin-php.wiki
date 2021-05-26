@@ -1,9 +1,9 @@
 
 [Factory classes](Factory-Classes)
 
-[Script](Scripts)
+[Scripts](Scripts)
 
-[Transaction](Transaction)
+[Transactions](Transactions)
 
 [Serialization](Serialization)
 
