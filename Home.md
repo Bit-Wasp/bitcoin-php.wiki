@@ -1,10 +1,10 @@
 
 [Factory classes](Factory-Classes)
 
-[Script](Script.md)
+[Script](Scripts)
 
-[Transaction](Transaction.md)
+[Transaction](Transaction)
 
-[Serialization](Serialization.md)
+[Serialization](Serialization)
 
-[Types](Types.md)
+[Types](Types-used-in-the-library)
