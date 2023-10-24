@@ -1,3 +1,9 @@
+# This repository is unmaintained.
+
+Forks:
+ - https://github.com/ProtonMail/bitcoin-php
+
+---
 
 [Factory classes](Factory-Classes)
 
